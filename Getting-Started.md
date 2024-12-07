@@ -55,8 +55,7 @@ You can select what objects to add lights to using **models** OR **addonNodes** 
 ### addonNodes
 - [Addon Node](https://ck.uesp.net/wiki/AddOnNode) index. Light Placer will attach lights to all addon nodes with this index found in the nif, eg. candle flames in candles/lanterns.
 
-![Imgur Image](https://i.imgur.com/PG3gMnc.png)
-
+![Imgur Image](https://i.imgur.com/nVlpM2t.png)
 ```json
   {
     "addonNodes": [ 49 ],
@@ -96,7 +95,9 @@ This config attaches lights to chandeliers in Dragonsreach. All other objects wi
 
 ## Light Placement
 
-Lights can be attached to points **OR** to any node or shape inside the nif. Select either `points` OR `nodes` (not both!).
+Lights can be attached to points **OR** to any node or shape inside the nif. 
+
+Select either `points` **OR** `nodes` (not both!).
 
 ```json
   {
