@@ -1,0 +1,115 @@
+# Light Properties
+
+```json
+"data":{
+   "light":"",
+   "color":[0,0,0],
+   "radius":1.0,
+   "fade":1.0,
+   "offset":[0,0,0],
+   "emittanceForm":"",
+   "conditions":[""],
+   "flags":"",
+   "colorController":{},
+   "radiusController":{},
+   "fadeController":{},
+   "transformController":{}
+}
+```
+
+| **Field**         | **Description**                                                                                           | **Required** |
+|--------------------|-----------------------------------------------------------------------------------------------------------|--------------|
+| light           | EditorID of the lightbulb to be attached.                                                                 | Required     |
+| color           | Override lightbulb color. Can be RGB (e.g., `255,0,0`) or normalized RGB (e.g., `1.0,0.0,0.0`).            | Optional     |
+| fade            | Override lightbulb fade.                                                                                  | Optional     |
+| radius          | Override lightbulb radius.                                                                                | Optional     |
+| offset          | Offset light position from the current point or node it is attached to.                                   | Optional     |
+| emittanceForm   | External emittance formID or editorID. Does not work on lights attached to actors.                        | Optional     |
+
+
+## Conditions
+
+You can add [conditions](https://ck.uesp.net/wiki/Condition_Functions) to lights so they can be toggled on/off when needed. Conditions update every second.
+
+eg. `Self IsSneaking NONE NONE == 1 AND`, `PlayerRef IsDead NONE NONE == 0 AND`
+
+```json
+  {
+    "models": [
+      "weapons\\steel\\steelsword.nif",
+      "weapons\\steel\\1stpersonsteelsword.nif"
+    ],
+    "lightData": [
+      {
+        "points": [ [ 0.0, 0.0, 0.0 ] ],
+        "data": {
+          "light": "TestLightingViolet",
+          "radius": 128.0,
+          "fade": 2.0,
+          "conditions": [ "Self IsActor NONE NONE == 0 OR", "Self IsWeaponOut NONE NONE == 2 AND" ]
+        }
+      }
+    ]
+  }
+```
+
+The sword will light up when dropped or drawn when equipped.
+
+## Flags
+
+Set of flags used by Community Shaders to mark lights for rendering purposes. Flags should be written exactly as shown.
+
+| Flag | Description |
+| ------------- | ------------- |
+| PortalStrict  | Light is flagged as "portal strict", ie. culled by room bounds  |
+| Simple  | Simple light, no contact shadows  |
+| Shadow  | Shadow casting light (NOT RECOMMENDED)  |
+
+```json
+"flags": "Simple,PortalStrict"
+```
+
+## Controllers
+
+Lights can be animated similar to how nif animation controllers work. Animation will cycle between each keyframe and loop back when the final key is reached.
+
+| TYPE | Description |
+| ------------- | ------------- |
+| Step  | No interpolation, value will be be immediately set once target time is reached  |
+| Linear  | Linear interpolation  |
+| Cubic  | Smooth transitions between values (similar to Quadratic key type used by nifs)  |
+
+```json
+    "radiusController": {
+      "interpolation": "Linear",
+      "keys": [
+        {
+          "time": 0.0,
+          "value": 1.0
+        },
+        {
+          "time": 1.0,
+          "value": 2.0
+        },
+        {
+          "time": 3.0,
+          "value": 1.0
+        }
+      ]
+    }
+```
+`colorController` and `transformController` are slightly specialized:
+
+```json
+{
+  "time": 3.0,
+  "color": [255,0,0]
+}
+```
+
+```json
+{
+  "time": 3.0,
+  "translation": [0,0,100]
+}
+```
