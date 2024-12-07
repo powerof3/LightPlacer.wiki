@@ -1,0 +1,41 @@
+JSON files must be placed in `Data/LightPlacer` folder, eg. `Data/LightPlacer/YourMod/File1.json` or `Data/LightPlacer/Mod2.json`
+
+# Format
+
+```
+[
+  {
+    // objects or effects to attach lights to
+    "models": [ "" ],		    // full model path to object OR
+    "addonNodes": [ 0 ],	    // addon node index OR
+    "visualEffects": [ "" ],	    // effectshader/art object formID/editorID OR
+
+    // lights
+    "lights": [
+      {
+        "whiteList": [""],	    // (optional)
+        "blackList": [""],          // (optional)
+        "points": [[0,0,0]],        // (points OR nodes) points to attach lights to
+        "nodes": [""],              // (points OR nodes) nodes to attach lights to
+
+        // light properties
+	"data": 
+          {
+            "light": "",	    // (required) light bulb formID/editorID
+	    "color": [0, 0, 0],	    // (optional) override lightbulb color
+	    "radius": 1.0,	    // (optional) override lightbulb radius
+	    "fade": 1.0,	    // (optional) override lightbulb fade/brightness
+            "offset": [0, 0, 0],    // (optional) offset position when positioning lights
+	    "emittanceForm": "",    // (optional) external emittance form
+	    "conditions": [""],	    // (optional) conditions to turn on/off lights when needed
+	    "flags": "",	    // (optional) flags used by Community Shaders
+	    "colorController": {}   // (optional) animated color controller.
+	    "radiusController": {}, // (optional) animated radius controller.
+            "fadeController": {}    // (optional) animated fade controller.
+	}
+      }
+    ]
+  }
+]
+```
+
