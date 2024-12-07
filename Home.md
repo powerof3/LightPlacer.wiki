@@ -11,5 +11,3 @@ The following types are supported:
 * Worn items - `Armor`, `Weapons`
 * Special FX - `Effect Shaders`, `Art Objects`
 
-For more information about the format, check out [JSON Layout](JSON)
-
