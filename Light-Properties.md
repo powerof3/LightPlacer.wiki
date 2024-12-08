@@ -24,7 +24,7 @@
 | fade            | Override lightbulb fade.                                                                                  | Optional     |
 | radius          | Override lightbulb radius.                                                                                | Optional     |
 | offset          | Offset light position from the current point or node it is attached to.                                   | Optional     |
-| emittanceForm   | External emittance formID or editorID. Does not work on lights attached to actors.                        | Optional     |
+| emittanceForm   | External emittance ID. Does not work on lights attached to actors.                        | Optional     |
 
 
 ## Conditions
