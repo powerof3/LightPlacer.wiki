@@ -40,6 +40,10 @@ They should follow this format:
 ]
 ```
 
+For more details, check out:
+
 [Attaching Lights To Objects](Attaching-Lights-To-Objects)
+
 [Light Placement](Light-Placement)
+
 [Light Properties](Light-Properties)
