@@ -36,9 +36,9 @@ Ignore the addon number in the node name, as it might be incorrect.
 1. Model Path (only for `addonNodes` or `visualEffects`)
 2. Reference ID
 3. Base Object ID
-4. Parent cell (formID/editorID)
-5. Worldspace (formID/editorID)
-6. Location (formID/editorID)
+4. Parent cell ID
+5. Worldspace ID
+6. Location ID
 
 ```json
 "addonNodes": [ 49 ],
