@@ -21,6 +21,4 @@ To get started, checkout:
 
 4. [Light Properties](Light-Properties)
 
-and 
-
-[Examples](Examples)
+5. [Examples](Examples)
