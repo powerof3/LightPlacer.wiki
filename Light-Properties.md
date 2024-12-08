@@ -78,7 +78,7 @@ Lights can be animated similar to how nif animation controllers work. Animation 
 | ------------- | ------------- |
 | Step  | No interpolation, value will be be immediately set once target time is reached  |
 | Linear  | Linear interpolation  |
-| Cubic  | Smooth transitions between values (similar to Quadratic key type used by nifs)  |
+| Cubic  | Smooth transitions between values (similar to Quadratic key type used by nifs). Forward/backward values are used  |
 
 ```json
     "radiusController": {
@@ -86,20 +86,26 @@ Lights can be animated similar to how nif animation controllers work. Animation 
       "keys": [
         {
           "time": 0.0,
-          "value": 1.0
+          "value": 1.0,
+          "forward": 0.0,
+          "backward": 0.0
         },
         {
           "time": 1.0,
-          "value": 2.0
+          "value": 2.0,
+          "forward": 0.0,
+          "backward": 0.0
         },
         {
           "time": 3.0,
-          "value": 1.0
+          "value": 1.0,
+          "forward": 0.0,
+          "backward": 0.0
         }
       ]
     }
 ```
-`colorController` and `transformController` are slightly specialized:
+`colorController` and `transformController` have their own field names for `value`.
 
 ```json
 {
