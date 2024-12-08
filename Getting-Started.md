@@ -1,5 +1,3 @@
-# Getting Started
-
 JSON files must be placed in `Data/LightPlacer` folder, eg. `Data/LightPlacer/YourMod/File1.json` or `Data/LightPlacer/Mod2.json`.
 
 They should follow this format:
