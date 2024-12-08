@@ -14,3 +14,9 @@ The following types are supported:
 To get started, checkout:
 
 1. [JSON Format](JSON-Format)
+
+2. [Attaching Lights To Objects](Attaching-Lights-To-Objects)
+
+3. [Light Placement](Light-Placement)
+
+4. [Light Properties](Light-Properties)
