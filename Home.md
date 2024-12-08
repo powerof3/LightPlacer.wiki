@@ -22,3 +22,5 @@ To get started, check out:
 4. [Light Properties](Light-Properties)
 
 5. [Examples](Examples)
+
+6. [Troubleshooting](Troubleshooting)
