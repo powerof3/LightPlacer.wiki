@@ -57,13 +57,14 @@ The sword will light up when dropped or drawn when equipped.
 
 ## Flags
 
-Set of flags used by Community Shaders to mark lights for rendering purposes. Flags should be written exactly as shown.
+Set of flags used to mark lights for rendering purposes. Flags should be written exactly as shown.
 
 | Flag | Description |
 | ------------- | ------------- |
 | PortalStrict  | Light is flagged as "portal strict", ie. culled by room bounds  |
 | Simple  | Simple light, no contact shadows  |
 | Shadow  | Shadow casting light (NOT RECOMMENDED)  |
+| NoExternalEmittance | Light will ignore any external emittance sources on the object it is attached to |
 
 ```json
 "flags": "Simple,PortalStrict"
