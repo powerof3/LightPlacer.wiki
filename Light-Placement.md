@@ -25,3 +25,5 @@ Select either `points` **OR** `nodes` (not both!).
     ]
   }
 ```
+
+To continue, check out [Light Properties](Light-Properties).
