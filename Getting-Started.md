@@ -5,12 +5,12 @@ They should follow this format:
 ```
 [
   {
-    // objects or effects to attach lights to
+    // attaching lights to objects
     "models": [ "" ],		     // full model path to object OR
     "addonNodes": [ 0 ],	     // addon node index OR
     "visualEffects": [ "" ],	     // effectshader/art object formID/editorID OR
 
-    // lights
+    // light placement
     "lights": [
       {
         "whiteList": [""],	     // (optional)
@@ -39,3 +39,7 @@ They should follow this format:
   }
 ]
 ```
+
+[Attaching Lights To Objects](Attaching-Lights-To-Objects)
+[Light Placement](Light-Placement)
+[Light Properties](Light-Properties)
