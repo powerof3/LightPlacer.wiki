@@ -12,6 +12,8 @@ Lights can be attached in one of three ways: **models** OR **addonNodes** OR **v
 - [Addon Node](https://ck.uesp.net/wiki/AddOnNode) index. Light Placer will attach lights to all addon nodes with this index found in the nif, eg. candle flames in candles/lanterns.
 
 ![Imgur Image](https://i.imgur.com/nVlpM2t.png)
+
+Ignore the addon number in the node name, as it might be incorrect.
 ```json
   {
     "addonNodes": [ 49 ],
