@@ -11,7 +11,7 @@ The following types are supported:
 * Worn items - `Armor`, `Weapons`
 * Special FX - `Effect Shaders`, `Art Objects`
 
-To get started, checkout:
+To get started, check out:
 
 1. [JSON Format](JSON-Format)
 
