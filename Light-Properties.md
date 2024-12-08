@@ -19,7 +19,7 @@
 
 | **Field**         | **Description**                                                                                           | **Required** |
 |--------------------|-----------------------------------------------------------------------------------------------------------|--------------|
-| light           | EditorID of the lightbulb to be attached.                                                                 | Required     |
+| light           | EditorID of the lightbulb to be attached.                                                               | Required     |
 | color           | Override lightbulb color. Can be RGB (e.g., `255,0,0`) or normalized RGB (e.g., `1.0,0.0,0.0`).            | Optional     |
 | fade            | Override lightbulb fade.                                                                                  | Optional     |
 | radius          | Override lightbulb radius.                                                                                | Optional     |
