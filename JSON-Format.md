@@ -47,3 +47,7 @@ For more details, check out:
 2. [Light Placement](Light-Placement)
 
 3. [Light Properties](Light-Properties)
+
+## Troubleshooting
+
+* If your lights are not showing up, check `po3_LightPlacer.log` in `My Documents/My Games/Skyrim Special Edition/SKSE` for any JSON errors.
