@@ -34,9 +34,11 @@ Ignore the addon number in the node name, as it might be incorrect.
 ### whiteList/blackList
 (optional) whitelist or blacklist lights from attaching to an object reference based on
 1. Model Path (only for `addonNodes` or `visualEffects`)
-2. Parent cell (formID/editorID)
-3. Worldspace (formID/editorID)
-4. Location (formID/editorID)
+2. Reference ID
+3. Base Object ID
+4. Parent cell (formID/editorID)
+5. Worldspace (formID/editorID)
+6. Location (formID/editorID)
 
 ```json
 "addonNodes": [ 49 ],
