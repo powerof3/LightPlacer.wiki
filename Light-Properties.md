@@ -6,6 +6,7 @@
    "color":[0,0,0],
    "radius":1.0,
    "fade":1.0,
+   "shadowDepthBias":1.0,
    "offset":[0,0,0],
    "emittanceForm":"",
    "conditions":[""],
@@ -23,7 +24,8 @@
 | color           | Override lightbulb color. Can be RGB (e.g., `255,0,0`) or normalized RGB (e.g., `1.0,0.0,0.0`).            | Optional     |
 | fade            | Override lightbulb fade.                                                                                  | Optional     |
 | radius          | Override lightbulb radius.                                                                                | Optional     |
-| offset          | Offset light position from the current point or node it is attached to.                                   | Optional     |
+| shadowDepthBias          | Controls shadow depth bias                                                                              | Required (for shadow casting lights)    |
+| offset          | Offset light position from the current point it is attached to.                                   | Optional     |
 | emittanceForm   | External emittance ID. Does not work on lights attached to actors.                        | Optional     |
 
 
@@ -63,11 +65,11 @@ Set of flags used to mark lights for rendering purposes. Flags should be written
 | ------------- | ------------- |
 | PortalStrict  | Light is flagged as "portal strict", ie. culled by room bounds  |
 | Simple  | Simple light, no contact shadows  |
-| Shadow  | Shadow casting light (NOT RECOMMENDED)  |
+| Shadow  | Shadow casting light. This flag is required for light to cast shadows  |
 | NoExternalEmittance | Light will ignore any external emittance sources on the object it is attached to |
 
 ```json
-"flags": "Simple,PortalStrict"
+"flags": "Simple|PortalStrict"
 ```
 
 ## Controllers
