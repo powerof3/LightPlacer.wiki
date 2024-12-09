@@ -6,6 +6,8 @@
 
 4. [Light Properties](https://github.com/powerof3/LightPlacer/wiki/Light-Properties)
 
+5. [Adding Shadow Casting Lights](https://github.com/powerof3/LightPlacer/wiki/Adding-Shadow-Casting-Lights)
+
 5. [Examples](https://github.com/powerof3/LightPlacer/wiki/Examples)
 
 6. [Troubleshooting](https://github.com/powerof3/LightPlacer/wiki/Troubleshooting)
