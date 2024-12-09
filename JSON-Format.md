@@ -25,6 +25,7 @@ They should follow this format:
 	    "color": [0, 0, 0],	     // (optional) override lightbulb color
 	    "radius": 1.0,	     // (optional) override lightbulb radius
 	    "fade": 1.0,	     // (optional) override lightbulb fade/brightness
+            "shadowDepthBias": 1.0   // (required) control shadow depth bias for shadow casting lights
             "offset": [0, 0, 0],     // (optional) offset position when positioning lights
 	    "emittanceForm": "",     // (optional) external emittance form
 	    "conditions": [""],	     // (optional) conditions to turn on/off lights when needed
