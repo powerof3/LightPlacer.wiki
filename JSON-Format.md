@@ -49,4 +49,8 @@ For more details, check out:
 
 3. [Light Properties](Light-Properties)
 
-3. [Examples](Examples)
+4. [Adding Shadow Casting Lights](Adding-Shadow-Casting-Lights)
+
+5. [Examples](Examples)
+
+6. [Troubleshooting](Troubleshooting)
