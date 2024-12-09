@@ -41,7 +41,7 @@ eg. `Self IsSneaking NONE NONE == 1 AND`, `PlayerRef IsDead NONE NONE == 0 AND`
       "weapons\\steel\\steelsword.nif",
       "weapons\\steel\\1stpersonsteelsword.nif"
     ],
-    "lightData": [
+    "lights": [
       {
         "points": [ [ 0.0, 0.0, 0.0 ] ],
         "data": {
