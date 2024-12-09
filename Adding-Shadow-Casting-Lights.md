@@ -1,6 +1,8 @@
 * Shadow casting lights require a shadowcaster lightbulb form, `Shadow` flag, and`shadowDepthBias` to prevent shadow striping.
 
-* These lights should be used **sparingly** - always limit it to a particular object reference using `whitelist`.
+* These lights should be used **sparingly** and **when needed** - limit of 4 shadowcasters per cell. 
+
+* Always limit it to a particular object reference using `whitelist`.
 
 ```json
 [
