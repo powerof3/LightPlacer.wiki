@@ -79,7 +79,7 @@ Set of flags used to mark lights for rendering purposes. Flags should be written
 
 Lights can be animated similar to how nif animation controllers work. Animation will cycle between each keyframe and loop back when the final key is reached.
 
-| TYPE | Description |
+| Interpolation | Description |
 | ------------- | ------------- |
 | Step  | No interpolation, value will be be immediately set once target time is reached  |
 | Linear  | Linear interpolation  |
