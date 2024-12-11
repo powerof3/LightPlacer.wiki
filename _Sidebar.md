@@ -10,4 +10,6 @@
 
 5. [Examples](https://github.com/powerof3/LightPlacer/wiki/Examples)
 
-6. [Troubleshooting](https://github.com/powerof3/LightPlacer/wiki/Troubleshooting)
+6. [Console Commands](https://github.com/powerof3/LightPlacer/wiki/Console-Commands)
+
+7. [Troubleshooting](https://github.com/powerof3/LightPlacer/wiki/Troubleshooting)
