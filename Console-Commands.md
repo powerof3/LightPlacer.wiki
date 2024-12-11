@@ -1,6 +1,6 @@
 ## LogLP (`logLP`)
 
-List all lights on the selected reference.
+List all lights attached to the selected reference (mesh and LP's internal light list)
 
 ## ToggleLPMarkers (`tlpm`)
 
