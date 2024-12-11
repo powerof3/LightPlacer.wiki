@@ -6,6 +6,7 @@
    "color":[0,0,0],
    "radius":1.0,
    "fade":1.0,
+   "fov":1.0,
    "shadowDepthBias":1.0,
    "offset":[0,0,0],
    "emittanceForm":"",
@@ -14,7 +15,8 @@
    "colorController":{},
    "radiusController":{},
    "fadeController":{},
-   "transformController":{}
+   "positionController":{},
+   "rotationController":{}
 }
 ```
 
@@ -24,6 +26,7 @@
 | color           | Override lightbulb color. Can be RGB (e.g., `255,0,0`) or normalized RGB (e.g., `1.0,0.0,0.0`).            | Optional     |
 | fade            | Override lightbulb fade.                                                                                  | Optional     |
 | radius          | Override lightbulb radius.                                                                                | Optional     |
+| fov          | Override lightbulb FOV (shadowcasting lights only).                                                                                | Optional     |
 | shadowDepthBias          | Controls shadow depth bias                                                                              | Required (for shadow casting lights)    |
 | offset          | Offset light position from the current point it is attached to.                                   | Optional     |
 | emittanceForm   | External emittance ID. Does not work on lights attached to actors.                        | Optional     |
@@ -107,7 +110,7 @@ Lights can be animated similar to how nif animation controllers work. Animation 
       ]
     }
 ```
-`colorController` and `transformController` have their own field names for `value`.
+`colorController`/`positionController``rotationController` have their own field names for `value`.
 
 ```json
 {
@@ -120,5 +123,11 @@ Lights can be animated similar to how nif animation controllers work. Animation 
 {
   "time": 3.0,
   "translation": [0,0,100]
+}
+```
+```json
+{
+  "time": 3.0,
+  "rotation": [0,90.0,0]
 }
 ```
