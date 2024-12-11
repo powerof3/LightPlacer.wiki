@@ -110,7 +110,7 @@ Lights can be animated similar to how nif animation controllers work. Animation 
       ]
     }
 ```
-`colorController`/`positionController``rotationController` have their own field names for `value`.
+`colorController`/`positionController`/`rotationController` have their own field names for `value`.
 
 ```json
 {
