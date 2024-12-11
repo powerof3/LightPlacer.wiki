@@ -28,7 +28,7 @@ Select either `points` **OR** `nodes` (not both!).
 
 ## Exceptions
 
-* `points` will not work when attaching lights to armor. Use `nodes` to attach lights to bones eg.
+* `points` will not work when attaching lights to armor on actors. Use `nodes` to attach lights to bones eg.
 
 ```json
   {
