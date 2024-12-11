@@ -53,4 +53,6 @@ For more details, check out:
 
 5. [Examples](Examples)
 
-6. [Troubleshooting](Troubleshooting)
+6. [Console Commands](Console-Commands)
+
+7. [Troubleshooting](Troubleshooting)
