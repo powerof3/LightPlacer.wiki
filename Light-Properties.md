@@ -9,6 +9,7 @@
    "fov":1.0,
    "shadowDepthBias":1.0,
    "offset":[0,0,0],
+   "rotation":[0,0,0]
    "emittanceForm":"",
    "conditions":[""],
    "flags":"",
@@ -29,6 +30,7 @@
 | fov          | Override lightbulb FOV (shadowcasting lights only).                                                                                | Optional     |
 | shadowDepthBias          | Controls shadow depth bias                                                                              | Required (for shadow casting lights)    |
 | offset          | Offset light position from the current point it is attached to.                                   | Optional     |
+| rotation          | Control lightbulb rotation (for spotlights). Unit uses degrees.                                   | Optional     |
 | emittanceForm   | External emittance ID. Does not work on lights attached to actors.                        | Optional     |
 
 
