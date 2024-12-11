@@ -71,6 +71,7 @@ Set of flags used to mark lights for rendering purposes. Flags should be written
 | PortalStrict  | Light is flagged as "portal strict", ie. culled by room bounds  |
 | Simple  | Simple light, no contact shadows  |
 | Shadow  | Shadow casting light. This flag is required for light to cast shadows  |
+| RandomAnimStart  | Random start time for animation controllers  |
 | NoExternalEmittance | Light will ignore any external emittance sources on the object it is attached to |
 
 ```json
