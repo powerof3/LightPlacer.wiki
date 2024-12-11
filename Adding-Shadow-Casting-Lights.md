@@ -2,7 +2,7 @@
 
 * These lights should be used **sparingly** and **when needed** - limit of 4 shadowcasters per cell. 
 
-* Always limit it to a particular object reference using `whitelist`.
+* Use a unique model or limit it to a particular object reference using `whitelist`.
 
 ```json
 [
