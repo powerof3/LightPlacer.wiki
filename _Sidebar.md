@@ -10,8 +10,8 @@
 
 6. [Adding Shadow Casting Lights](https://github.com/powerof3/LightPlacer/wiki/Adding-Shadow-Casting-Lights)
 
-7. [Examples](https://github.com/powerof3/LightPlacer/wiki/Examples)
+7. [Console Commands](https://github.com/powerof3/LightPlacer/wiki/Console-Commands)
 
-8. [Console Commands](https://github.com/powerof3/LightPlacer/wiki/Console-Commands)
+8. [Examples](https://github.com/powerof3/LightPlacer/wiki/Examples)
 
 9. [Troubleshooting](https://github.com/powerof3/LightPlacer/wiki/Troubleshooting)
