@@ -1,10 +1,10 @@
 ## LogLP (`logLP`)
 
-List all lights attached to the selected reference (mesh and LP's internal light list)
+List all lights attached to the selected reference's 3D.
 
 ## ToggleLPMarkers (`tlpm`)
 
-Toggle debug light markers on and off.
+Toggle debug light markers on and off. Debug markers should be first enabled in Data/SKSE/Plugins/po3_LightPlacer.ini.
 
 ## ReloadLP (`ReloadLP`)
 
