@@ -21,8 +21,10 @@ To get started, check out:
 
 4. [Light Properties](Light-Properties)
 
-5. [Examples](Examples)
+5. [Light Properties](Light-Properties)
 
 6. [Console Commands](Console-Commands)
 
-7. [Troubleshooting](Troubleshooting)
+7. [Examples](Examples)
+
+8. [Troubleshooting](Troubleshooting)
