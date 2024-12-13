@@ -12,6 +12,8 @@
 
 7. [Console Commands](https://github.com/powerof3/LightPlacer/wiki/Console-Commands)
 
+8. [Disabling Game Lights](https://github.com/powerof3/LightPlacer/wiki/Disabling-Game-Lights)
+
 8. [Examples](https://github.com/powerof3/LightPlacer/wiki/Examples)
 
 9. [Troubleshooting](https://github.com/powerof3/LightPlacer/wiki/Troubleshooting)
