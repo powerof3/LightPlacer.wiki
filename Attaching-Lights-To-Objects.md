@@ -1,6 +1,8 @@
 Lights can be attached in one of three ways: **models** OR **addonNodes** OR **visualEffects**.
 ### models
-- Full model path to object/armor/weapon/creature.
+- Full model path.
+
+`Model` will work on all types (objects, armors, hit shaders) mentioned except effect shaders.
 
 ```json
   {
@@ -22,7 +24,7 @@ Ignore the addon number in the node name, as it might be incorrect.
 ```
 
 ### visualEffects
-- Effect Shader or Art Object ID eg. `"EnchShockFXShader"`,`"0x1234~MyCoolSpellMod.esp"`. This is for spell art or hit effects.
+- Effect Shader or Art Object ID eg. `"EnchShockFXShader"`,`"0x1234~MyCoolSpellMod.esp"`. This is for spell art, hit effects, casting art.
 
 ```json
   {
