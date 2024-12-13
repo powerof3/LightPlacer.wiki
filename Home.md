@@ -9,7 +9,7 @@ The following types are supported:
 * Static objects - `Statics`, `Movable Statics`, `Furniture`, `Doors`, `Containers`, `Activators`, `Flora`
 * Dynamic objects - `Misc Objects`, `Soul Gems`, `Books`, `Potions`, `Ingredients`
 * Worn items - `Armor`, `Weapons`
-* Special FX - `Effect Shaders`, `Art Objects`
+* Special FX - `Effect Shaders`, `Art Objects` (spell hit effects, hit shaders, casting art)
 
 To get started, check out:
 
