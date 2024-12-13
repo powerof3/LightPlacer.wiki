@@ -25,22 +25,3 @@ Select either `points` **OR** `nodes` (not both!).
     ]
   }
 ```
-
-## Exceptions
-
-* `points` will not work when attaching lights to armor on actors. Use `nodes` to attach lights to bones eg.
-
-```json
-  {
-    "models": [
-      "clothes\\mageapprentice\\mageapprenticehood_1.nif",
-      "clothes\\mageapprentice\\mageapprenticehood_0.nif"
-    ],
-    "lights": [
-      {
-        "nodes": [ "NPC Head [Head]" ],
-        "data": {}
-      }
-    ]
-  }
-```
