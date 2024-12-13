@@ -21,7 +21,7 @@ To get started, check out:
 
 4. [Light Properties](Light-Properties)
 
-5. [Light Properties](Light-Properties)
+5. [Adding Shadow Casting Lights](Adding-Shadow-Casting-Lights)
 
 6. [Console Commands](Console-Commands)
 
