@@ -51,8 +51,8 @@ For more details, check out:
 
 4. [Adding Shadow Casting Lights](Adding-Shadow-Casting-Lights)
 
-5. [Examples](Examples)
+5. [Console Commands](Console-Commands)
 
-6. [Console Commands](Console-Commands)
+6. [Examples](Examples)
 
 7. [Troubleshooting](Troubleshooting)
