@@ -26,14 +26,16 @@ They should follow this format:
 	    "radius": 1.0,	     // (optional) override lightbulb radius
 	    "fade": 1.0,	     // (optional) override lightbulb fade/brightness
             "shadowDepthBias": 1.0   // (required) control shadow depth bias for shadow casting lights
-            "offset": [0, 0, 0],     // (optional) offset position when positioning lights
+            "offset": [0, 0, 0],     // (optional) offset position from point or node
+            "rotation": [0, 0, 0],   // (optional) set rotation (for spotlights)
 	    "emittanceForm": "",     // (optional) external emittance form
 	    "conditions": [""],	     // (optional) conditions to turn on/off lights when needed
 	    "flags": "",	     // (optional) flags used by Community Shaders
-	    "colorController": {}    // (optional) animated color controller.
+	    "colorController": {},   // (optional) animated color controller.
 	    "radiusController": {},  // (optional) animated radius controller.
-            "fadeController": {}     // (optional) animated fade controller.
-            "transformController":{} // (optional) animated position controller
+            "fadeController": {},    // (optional) animated fade controller.
+            "positionController":{}  // (optional) animated position controller
+            "rotationController":{}  // (optional) animated rotation controller
 	}
       }
     ]
