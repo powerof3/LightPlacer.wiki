@@ -34,7 +34,7 @@ They should follow this format:
 	    "colorController": {},   // (optional) animated color controller.
 	    "radiusController": {},  // (optional) animated radius controller.
             "fadeController": {},    // (optional) animated fade controller.
-            "positionController":{}  // (optional) animated position controller
+            "positionController":{}, // (optional) animated position controller
             "rotationController":{}  // (optional) animated rotation controller
 	}
       }
