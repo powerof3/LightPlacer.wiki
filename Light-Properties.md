@@ -23,7 +23,7 @@
 
 | **Field**         | **Description**                                                                                           | **Required** |
 |--------------------|-----------------------------------------------------------------------------------------------------------|--------------|
-| light           | EditorID of the lightbulb to be attached.                                                               | Required     |
+| light           | EditorID of the lightbulb to be attached. Multiple editorIDs can be chained using "\|" eg. ("DefaultGreen01NS\|WRCandleFlickerNS"). The first valid form will be picked.                                                              | Required     |
 | color           | Override lightbulb color. Can be RGB (e.g., `255,0,0`) or normalized RGB (e.g., `1.0,0.0,0.0`).            | Optional     |
 | fade            | Override lightbulb fade.                                                                                  | Optional     |
 | radius          | Override lightbulb radius.                                                                                | Optional     |
