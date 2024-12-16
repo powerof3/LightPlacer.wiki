@@ -2,7 +2,7 @@ Version 2.0 includes the ability to disable light object references (that were p
 
 1. To disable ALL game lights, set `bDisableAllGameLights` to true in `Data/SKSE/Plugins/po3_LightPlacer.ini`
 
-* You can selectively whitelist from lights being disabled. Add the mods or references you want to disable under `[LightWhiteList]`.
+* You can selectively whitelist from lights being disabled. Add the mods or references you want to stay enabled under `[LightWhiteList]`.
 
 ```ini
 [LightWhiteList]
