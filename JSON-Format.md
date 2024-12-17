@@ -28,7 +28,7 @@ They should follow this format:
             "shadowDepthBias": 1.0   // (required) control shadow depth bias for shadow casting lights
             "offset": [0, 0, 0],     // (optional) offset position from point or node
             "rotation": [0, 0, 0],   // (optional) set rotation (for spotlights)
-	    "externalEmittance": "",     // (optional) external emittance form
+	    "externalEmittance": "", // (optional) external emittance form
 	    "conditions": [""],	     // (optional) conditions to turn on/off lights when needed
 	    "flags": "",	     // (optional) flags used by Community Shaders
 	    "colorController": {},   // (optional) animated color controller.
