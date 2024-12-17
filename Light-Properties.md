@@ -10,7 +10,7 @@
    "shadowDepthBias":1.0,
    "offset":[0,0,0],
    "rotation":[0,0,0]
-   "emittanceForm":"",
+   "externalEmittance":"",
    "conditions":[""],
    "flags":"",
    "colorController":{},
@@ -31,7 +31,7 @@
 | shadowDepthBias          | Controls shadow depth bias                                                                              | Required (for shadow casting lights)    |
 | offset          | Offset light position from the current point/node it is attached to.                                   | Optional     |
 | rotation          | Control lightbulb rotation (for spotlights). Unit is in degrees.                                   | Optional     |
-| emittanceForm   | External emittance ID. Does not work on lights attached to actors.                        | Optional     |
+| externalEmittance   | External emittance ID. Does not work on lights attached to actors.                        | Optional     |
 
 
 ## Conditions
