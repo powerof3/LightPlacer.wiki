@@ -12,6 +12,7 @@
    "rotation":[0,0,0]
    "externalEmittance":"",
    "conditions":[""],
+   "conditionalNodes":[""],
    "flags":"",
    "colorController":{},
    "radiusController":{},
@@ -62,6 +63,14 @@ eg. `Self IsSneaking NONE NONE == 1 AND`, `PlayerRef IsDead NONE NONE == 0 AND`
 
 The sword will light up when dropped or drawn when equipped.
 
+### Conditional Nodes
+
+Nodes or shapes to be toggled based on conditions (hidden when light is off and vice versa)
+
+```json
+"conditionalNodes": [ "Node1", "Shape2" ]
+```
+
 ## Flags
 
 Set of flags used to mark lights for rendering purposes. Flags should be written exactly as shown.
@@ -71,7 +80,7 @@ Set of flags used to mark lights for rendering purposes. Flags should be written
 | PortalStrict  | Light is flagged as "portal strict", ie. culled by room bounds  |
 | Simple  | Simple light, no contact shadows  |
 | Shadow  | Shadow casting light. This flag is required for light to cast shadows  |
-| SyncAddonNodes | Toggles addon nodes based on condition state. Works with `models` and `addonNodes` |
+| SyncAddonNodes | Toggles addon nodes based on light state. Works with `models` and `addonNodes` |
 | IgnoreScale | Prevents light fade and radius from being affected by object scaling |
 | RandomAnimStart  | Random start time for animation controllers  |
 | NoExternalEmittance | Light will ignore any external emittance sources on the object it is attached to |
