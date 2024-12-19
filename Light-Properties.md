@@ -80,6 +80,8 @@ Set of flags used to mark lights for rendering purposes. Flags should be written
 | PortalStrict  | Light is flagged as "portal strict", ie. culled by room bounds  |
 | Simple  | Simple light, no contact shadows  |
 | Shadow  | Shadow casting light. This flag is required for light to cast shadows  |
+| UpdateOnWaiting | Only update conditions after waiting |
+| UpdateOnCellTransition| Only update conditions during cell transitions (interior ↔ exterior) |
 | SyncAddonNodes | Toggles addon nodes based on light state. Works with `models` and `addonNodes` |
 | IgnoreScale | Prevents light fade and radius from being affected by object scaling |
 | RandomAnimStart  | Random start time for animation controllers  |
