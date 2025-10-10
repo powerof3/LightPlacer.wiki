@@ -72,7 +72,7 @@
 ```json
 [
   {
-    "visualEffects": [ "EnchShockFXShader" ],
+    "formIDs": [ "EnchShockFXShader" ],
     "lights": [
       {
         "points": [ [ 0.0, 0.0, 0.0 ] ],
