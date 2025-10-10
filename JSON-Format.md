@@ -7,8 +7,9 @@ They should follow this format:
   {
     // attaching lights to objects
     "models": [ "" ],		     // full model path to object OR
-    "addonNodes": [ 0 ],	     // addon node index OR
-    "visualEffects": [ "" ],	     // effectshader/art object formID/editorID OR
+    "addonNodes": [ 0 ],	     // addon node index OR (deprecated)
+    "visualEffects": [ "" ],	     // effectshader/art object formID/editorID OR (deprecated, use formIDs)
+    "formIDs": [ "" ],	             // formID/editorID of object/worn item/vfx OR (deprecated, use formIDs)
 
     // light placement
     "lights": [
