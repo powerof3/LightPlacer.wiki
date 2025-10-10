@@ -9,7 +9,7 @@ They should follow this format:
     "models": [ "" ],		     // full model path to object OR
     "addonNodes": [ 0 ],	     // addon node index OR (deprecated)
     "visualEffects": [ "" ],	     // effectshader/art object formID/editorID OR (deprecated, use formIDs)
-    "formIDs": [ "" ],	             // formID/editorID of object/worn item/vfx OR (deprecated, use formIDs)
+    "formIDs": [ "" ],	             // formID/editorID of object/worn item/vfx OR
 
     // light placement
     "lights": [
