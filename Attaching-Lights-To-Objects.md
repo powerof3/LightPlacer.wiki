@@ -1,5 +1,5 @@
 Lights can be attached in one of three ways: **models** OR **addonNodes** OR **visualEffects**.
-### models
+### **models**
 - Full model path.
 
 `Model` will work on all types (objects, armors, hit shaders) mentioned except effect shaders.
@@ -10,7 +10,7 @@ Lights can be attached in one of three ways: **models** OR **addonNodes** OR **v
     "lights": []
   },
 ```
-### addonNodes
+### **addonNodes** (**DEPRECATED**)
 - [Addon Node](https://ck.uesp.net/wiki/AddOnNode) index. Light Placer will attach lights to all addon nodes with this index found in the nif, eg. candle flames in candles/lanterns.
 
 ![Imgur Image](https://i.imgur.com/nVlpM2t.png)
@@ -23,17 +23,16 @@ Ignore the addon number in the node name, as it might be incorrect.
   },
 ```
 
-### visualEffects
-- Effect Shader or Art Object ID eg. `"EnchShockFXShader"`,`"0x1234~MyCoolSpellMod.esp"`. This is for spell art, hit effects, casting art.
-
+### **formIDs** (formerly **visualEffects**)
+- FormIDs/EditorIDs of object/armor/visual effect ID eg. `"EnchShockFXShader"`,`"0x1234~MyCoolSpellMod.esp"`. 
 ```json
   {
-    "visualEffects": [ "EnchShockFXShader" ],
+    "formIDs": [ "EnchShockFXShader" ],
     "lights": []
   },
 ```
 
-### whiteList/blackList
+### **whiteList/blackList**
 (optional) whitelist or blacklist lights from attaching to an object reference based on
 1. Model Path (only for `addonNodes` or `visualEffects`)
 2. Reference ID
